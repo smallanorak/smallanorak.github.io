@@ -76,7 +76,7 @@ Web 应用与企业官网、管理后台与业务中台、微信 / 支付宝 / �
 
 | 能力域 | 对应仓库 |
 | --- | --- |
-| 传统行业业务系统 | [liteerp](https://github.com/smallanorak/liteerp) |
+| 传统行业业务系统 | [lite-erp](https://github.com/smallanorak/lite-erp) |
 | 互联网产品与平台 | [faq-platform](https://github.com/smallanorak/faq-platform)（多租户 + 计费 + 开放接入） |
 | 物联网与设备数据 | 能力卡（设备接入、时序、规则、大屏） |
 | AI 应用开发 | [faq-platform](https://github.com/smallanorak/faq-platform)、[devpipeline-skills](https://github.com/smallanorak/devpipeline-skills) |
