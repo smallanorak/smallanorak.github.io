@@ -81,7 +81,7 @@ Web 应用与企业官网、管理后台与业务中台、微信 / 支付宝 / �
 | 物联网与设备数据 | 能力卡（设备接入、时序、规则、大屏） |
 | AI 应用开发 | [faq-platform](https://github.com/smallanorak/faq-platform)、[devpipeline-skills](https://github.com/smallanorak/devpipeline-skills) |
 | 软件形态：全栈交付 | 站点形态清单，按项目落地 |
-| 研发效能与端侧交付 | [deploy-hub](https://github.com/smallanorak/deploy-hub)、[devpipeline-skills](https://github.com/smallanorak/devpipeline-skills)、[vaultbox](https://github.com/smallanorak/vaultbox)、[todotime](https://github.com/smallanorak/todotime)、[xiushenji-app](https://github.com/smallanorak/xiushenji-app)、[reading-platform-android](https://github.com/smallanorak/reading-platform-android)、[structure-scan](https://github.com/smallanorak/structure-scan) |
+| 研发效能与端侧交付 | [deploy-hub](https://github.com/smallanorak/deploy-hub)、[devpipeline-skills](https://github.com/smallanorak/devpipeline-skills)、[vaultbox](https://github.com/smallanorak/vaultbox)、[todotime](https://github.com/smallanorak/todotime)、[xiushenji-h5](https://github.com/smallanorak/xiushenji-h5)、[reading-platform-android](https://github.com/smallanorak/reading-platform-android)、[structure-scan](https://github.com/smallanorak/structure-scan) |
 
 ## 关键词（搜索用）
 
